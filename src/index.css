@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .clip-path-slant {
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  }
+}
+
+/* Base elements */
+body {
+  @apply bg-obsidian text-ivory font-sans antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-sans font-bold tracking-tight text-ivory;
+}
+
+p {
+  @apply font-sans font-normal text-ivory/80;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-obsidian;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gold/50;
+}
+
+/* Hover Utilities */
+.magnetic-btn {
+  @apply transition-all duration-300 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] hover:scale-105;
+}
+
+.gold-glass {
+  @apply bg-obsidian-light/50 backdrop-blur-md border border-gold/20 shadow-xl;
+}
+
+.dark-glass {
+  @apply bg-slate/30 backdrop-blur-xl border border-ivory/5;
+}
+
+/* Ticker Marquee fix */
+.ticker-content {
+  display: flex;
+  white-space: nowrap;
+}

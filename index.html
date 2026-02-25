@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sovereign Remodeling | Reading's Premier Design-Build Firm</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Reading's trusted luxury remodeling firm. Specializing in kitchen remodeling, bathroom oasis, and whole-home renovations. Uncompromising quality." />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Sovereign Remodeling | Reading's Premier Design-Build Firm" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.sovereignremodeling.com/" />
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1200" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:description"
+    content="Reading's trusted luxury remodeling firm. Specializing in kitchen remodeling, bathroom oasis, and whole-home renovations. Uncompromising quality." />
+  <meta property="og:site_name" content="Sovereign Remodeling" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- JSON-LD Schema Markup -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.sovereignremodeling.com/#organization",
+      "name": "Sovereign Remodeling",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800",
+      "description": "Reading's premier design-build remodeling firm, delivering uncompromising quality and timeless aesthetics since 2008.",
+      "url": "https://www.sovereignremodeling.com/",
+      "telephone": "+1-512-555-0199",
+      "email": "hello@sovereignremodeling.com",
+      "priceRange": "$$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1521 Butter Ln",
+        "addressLocality": "Reading",
+        "addressRegion": "PA",
+        "postalCode": "19606",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.3341,
+        "longitude": -75.8821
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Reading"},
+        {"@type": "City", "name": "Wyomissing"},
+        {"@type": "City", "name": "Sinking Spring"}
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Bill"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "150",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+    </script>
+
+  <!-- Global Noise Overlay pattern -->
+  <svg style="position: absolute; width: 0; height: 0; pointer-events: none;">
+    <filter id="noiseFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+  </svg>
+
+  <!-- Google Fonts: Inter, Playfair Display, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Noise element applying filter -->
+  <div class="pointer-events-none fixed inset-0 z-[9999] opacity-[0.04]" style="filter: url(#noiseFilter);"></div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
