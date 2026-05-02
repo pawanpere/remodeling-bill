@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Project data (local-only, contains business data)
+data/ledger_map.db
+data/recon.db
+data/exports/
+data/logs/
+data/samples/*.xlsx
+data/samples/*.xls
+
+# Local config overrides
+config.local.yaml
+*.env
+.env

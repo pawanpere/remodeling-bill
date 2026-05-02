@@ -1,0 +1,33 @@
+# Tally Automation - configuration
+# Replace REPLACE_* values before running against a real Tally company.
+
+company:
+  name: "REPLACE Manufacturing Pvt Ltd"
+  state_code: "27"           # 2-digit GST state code, e.g. 27 = Maharashtra
+  gstin: "27XXXXXXXXXXXZX"
+
+tally:
+  url: "http://localhost:9000"
+  company_name: "REPLACE Manufacturing"
+  timeout_seconds: 30
+
+ledgers:
+  cgst: "Input CGST"
+  sgst: "Input SGST"
+  igst: "Input IGST"
+  cess: "Input Cess"
+  rounding_off: "Rounding Off"
+  rate_specific_purchase:
+    0: "Purchase Exempt"
+    5: "Purchase @ 5%"
+    12: "Purchase @ 12%"
+    18: "Purchase @ 18%"
+    28: "Purchase @ 28%"
+
+policy:
+  auto_create_supplier_ledgers: false
+  skip_ineligible_itc: true
+  skip_reverse_charge: true
+  skip_amendments: true
+  voucher_number_strategy: "supplier_invoice_no"
+  duplicate_check_scope: "financial_year"
